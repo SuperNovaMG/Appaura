@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Appaura</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:#000000; color:#EDF3FA; margin:0; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.65; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 19px; margin-top: 32px; color:#8AC926; }
+  .meta { color:#93A5BC; font-size: 14px; }
+  strong { color:#fff; }
+  a { color:#8AC926; }
+  ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy — Appaura</h1>
+<p class="meta"><strong>Effective date:</strong> 3 December 2026<br>
+<strong>App:</strong> Appaura — Apps Backup &amp; Restore (package <code>com.apkora.app</code>)<br>
+<strong>Developer:</strong> SuperNova MG (support: <a href="https://supernovamg-support.pages.dev/">supernovamg-support.pages.dev</a>)</p>
+
+<p>This Privacy Policy explains what information Appaura does and does not handle. In short: <strong>Appaura does not collect, transmit, sell, or share your personal data. Everything happens on your device.</strong></p>
+
+<h2>1. Information we collect</h2>
+<p><strong>None.</strong> Appaura has no user accounts, no analytics, no advertising SDKs, no crash-reporting SDKs, and no servers. The developer never receives your data. The app itself declares <strong>no INTERNET permission</strong>.</p>
+
+<h2>2. Information processed locally on your device</h2>
+<p>To provide its core function, Appaura processes the following <strong>only on your device</strong>, and it never leaves your device unless you explicitly send it somewhere:</p>
+<ul>
+<li><strong>Installed app list</strong> (app names, package names, versions, sizes, and whether an app uses split APKs). Required to show you which apps you can back up. Never uploaded or shared.</li>
+<li><strong>Backup files</strong> you create (copies of installed apps' APK files, plus any files you explicitly pick with the system file picker), stored in a folder <strong>you choose</strong> on your device, or in Appaura's app-specific folder.</li>
+<li><strong>Backup records and history</strong> (file names, sizes, SHA-256 integrity hashes, dates, operation outcomes), stored in a local database on your device.</li>
+<li><strong>Your settings</strong> (backup folder, theme, preferences), stored locally.</li>
+</ul>
+<p>An Appaura backup contains installable app packages (APK files) and files you pick yourself. It <strong>never</strong> includes another app's private data, accounts, passwords, or login sessions — Android does not permit that, and Appaura does not attempt it.</p>
+
+<h2>3. Permissions and why they are used</h2>
+<ul>
+<li><strong>QUERY_ALL_PACKAGES</strong> — Appaura's core function is listing your installed apps so you can back them up. There is no narrower Android API for this. The app list is processed on-device only and never transmitted.</li>
+<li><strong>REQUEST_INSTALL_PACKAGES</strong> — used only to hand backup APK files to Android's official package installer when you tap Restore. The system installer makes the final decision; Appaura cannot install anything silently.</li>
+<li><strong>POST_NOTIFICATIONS</strong> — used only to show backup results and reminders. You can deny or revoke it at any time.</li>
+<li><strong>Storage access (system folder/file picker, Storage Access Framework)</strong> — Appaura accesses only the folders and files you explicitly select. It does not scan your storage.</li>
+</ul>
+
+<h2>4. Sharing</h2>
+<p>Appaura shares data <strong>only when you ask it to</strong>: if you tap Share on a backup, the file is sent through Android's Sharesheet to the app or person <strong>you</strong> choose, using a secure content URI.</p>
+
+<h2>5. Purchases</h2>
+<p>This version of Appaura is completely free and contains <strong>no in-app purchases</strong>. Appaura Pro is planned for a future release ("Coming Soon" in the app); when it launches, this policy will be updated before any purchase option appears.</p>
+
+<h2>6. Data retention and deletion</h2>
+<p>All Appaura data lives on your device, under your control:</p>
+<ul>
+<li>Delete any backup at any time from the Backups screen (this deletes the actual files).</li>
+<li>Clear operation history from the History screen.</li>
+<li>Uninstalling Appaura removes its app-specific folder, settings, and local database. Backup files you saved in a folder you chose remain wherever you put them until you delete them — they are your files.</li>
+</ul>
+<p>Because the developer collects nothing, there is no server-side data to request, export, or delete.</p>
+
+<h2>7. Security</h2>
+<ul>
+<li>Backup integrity is verified with SHA-256 hashes.</li>
+<li>Files are shared only through Android's secure content-URI mechanism (FileProvider / Storage Access Framework), never raw file paths.</li>
+</ul>
+
+<h2>8. Children</h2>
+<p>Appaura is a utility app not directed at children under 13, and it collects no data from anyone, including children.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If this policy changes, the updated version will be published at the same URL with a new effective date, and material changes will be noted in the app's release notes.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about this policy: via the support page — <a href="https://supernovamg-support.pages.dev/">supernovamg-support.pages.dev</a></p>
+</main>
+</body>
+</html>

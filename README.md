@@ -70,6 +70,10 @@ Appaura collects **nothing**: no analytics, no ads, no trackers, no account, no 
 - **Support page:** https://supernovamg-support.pages.dev/
 - **Issues & feedback:** open an issue in this repository
 
+## 📄 License
+
+Appaura is **proprietary, closed-source software** — © 2026 SuperNova MG, all rights reserved. You may download and install the official APK from Releases for personal use. Copying, modifying, re-uploading or redistributing the app or any content of this repository is not permitted. See [LICENSE](LICENSE).
+
 ---
 
 *Appaura is a closed-source app by SuperNova MG. This repository is the official download page — the app's source code is not published here. If Appaura saved your apps once, consider starring the repo ⭐ — it helps others find it in GitHub Store / Komi Store.*

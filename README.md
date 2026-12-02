@@ -15,6 +15,10 @@
 
 Appaura is a private, offline-first Android app that backs up your installed apps (APKs and split-APK sets) to a folder **you** choose, verifies every backup, and restores them anytime with the official Android installer. No account. No cloud upload. No ads. No tracking.
 
+## 🛠️ Built with
+
+100% native Android — **Kotlin** + **Jetpack Compose** (Material 3), MVVM architecture, Room database, Storage Access Framework. No cross-platform frameworks, no WebView wrappers — a real native app, built for speed and privacy.
+
 ## 📥 Download & install
 
 1. Go to the [**Releases**](../../releases/latest) page and download **`Appaura-1.0.0.apk`**.

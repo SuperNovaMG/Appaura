@@ -35,9 +35,9 @@ Every release APK is signed with the same developer key, so updates always insta
 
 ## 📸 Screenshots
 
-| Apps | Backups | Settings | Pro |
-|---|---|---|---|
-| ![Apps](screenshots/01-apps.png) | ![Backups](screenshots/02-backups.png) | ![Settings](screenshots/03-settings.png) | ![Pro](screenshots/04-pro.png) |
+| Apps | Settings |
+|---|---|
+| ![Apps](screenshots/01-apps.jpg) | ![Settings](screenshots/02-settings.jpg) |
 
 ## ✨ Features (free)
 

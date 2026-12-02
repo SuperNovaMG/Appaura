@@ -22,12 +22,12 @@ Appaura is a private, offline-first Android app that backs up your installed app
 ## 📥 Download & install
 
 <p align="center">
-  <a href="https://github.com/SuperNovaMG/Appaura/releases/latest"><img src="https://img.shields.io/badge/Download-APK%20v1.0.0-brightgreen?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"></a>
+  <a href="https://github.com/SuperNovaMG/Appaura/releases/latest"><img src="assets/badge-github.svg" height="64" alt="Get it on GitHub"></a>
   &nbsp;
-  <a href="https://komistore.app/download/"><img src="https://img.shields.io/badge/Get%20it%20on-Komi%20Store-blue?style=for-the-badge" alt="Get it on Komi Store"></a>
+  <a href="https://komistore.app/download/"><img src="assets/badge-komi.svg" height="64" alt="Get it on Komi Store"></a>
 </p>
 
-**Direct APK (easiest):** tap **Download APK** above, open the file, and allow "Install unknown apps" for your browser/file manager when Android asks. Done.
+**Direct APK (easiest):** tap the **GitHub** badge above, download `Appaura-1.0.0.apk`, open the file, and allow "Install unknown apps" for your browser/file manager when Android asks. Done.
 
 **Via Komi Store (one-tap install + auto-updates):** install [Komi Store](https://komistore.app/download/), open it, search **Appaura**, and tap Install. Komi reads this repository directly, so new releases appear there automatically as updates.
 
